@@ -16,6 +16,7 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 from django.http import HttpResponse
+from django.shortcuts import render
 
 
 def hello_world(request):
@@ -23,7 +24,13 @@ def hello_world(request):
     return HttpResponse("20231201024 邰定敏")
 
 
+def single_page(request):
+    """单页面应用视图函数"""
+    return render(request, 'singlepage.html')
+
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('', hello_world, name='hello_world'),
+    path('singlepage/', single_page, name='single_page'),
 ]
