@@ -20,7 +20,7 @@ from django.http import HttpResponse
 
 def hello_world(request):
     """Hello World视图函数"""
-    return HttpResponse("Hello, World! 欢迎来到Django世界！")
+    return HttpResponse("20231201024 邰定敏")
 
 
 urlpatterns = [
